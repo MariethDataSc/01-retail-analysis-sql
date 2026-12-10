@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos: no se versionan, se descargan o se generan con el código
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Base de datos local
+*.db
+*.sqlite
+
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db
